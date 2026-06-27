@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Стиль 3 — Смелый</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #0a0a0a; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px; }
+  .card { max-width: 580px; width: 100%; }
+  .step { font-size: 11px; color: #444; margin-bottom: 16px; letter-spacing: 3px; text-transform: uppercase; }
+  .progress { display: flex; gap: 4px; margin-bottom: 48px; }
+  .seg { flex: 1; height: 3px; background: #1e1e1e; border-radius: 2px; }
+  .seg.active { background: #6366f1; }
+  h2 { font-size: 32px; font-weight: 700; color: #ffffff; margin-bottom: 40px; line-height: 1.25; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option { padding: 20px 24px; border: 1px solid #1e1e1e; border-radius: 8px; font-size: 15px; color: #888; cursor: pointer; transition: all 0.2s; display: flex; align-items: center; gap: 16px; }
+  .option:hover { border-color: #6366f1; color: #fff; background: #0f0f1f; }
+  .num { font-size: 11px; font-weight: 700; color: #333; letter-spacing: 1px; min-width: 20px; }
+  .option:hover .num { color: #6366f1; }
+  .label { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); background: #6366f1; color: white; padding: 6px 20px; border-radius: 100px; font-size: 13px; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="label">Стиль 3 — Смелый / тёмный</div>
+<div class="card">
+  <div class="step">Вопрос 1 из 8</div>
+  <div class="progress">
+    <div class="seg active"></div>
+    <div class="seg"></div>
+    <div class="seg"></div>
+    <div class="seg"></div>
+    <div class="seg"></div>
+    <div class="seg"></div>
+    <div class="seg"></div>
+    <div class="seg"></div>
+  </div>
+  <h2>Открылись три срочные вакансии одновременно. Как расставишь приоритеты?</h2>
+  <div class="options">
+    <div class="option"><span class="num">01</span> Смотрю на данные — какая влияет на бизнес больше всего</div>
+    <div class="option"><span class="num">02</span> Запускаю автоматизацию — пусть AI отсеет кандидатов пока я думаю</div>
+    <div class="option"><span class="num">03</span> Строю план закрытия всех трёх с учётом зависимостей</div>
+    <div class="option"><span class="num">04</span> Смотрю кого из внутреннего кадрового резерва можно вырастить</div>
+  </div>
+</div>
+</body>
+</html>

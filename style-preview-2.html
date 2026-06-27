@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Стиль 2 — Минималистичный</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #fafafa; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px; }
+  .card { background: white; border-radius: 4px; padding: 64px; max-width: 560px; width: 100%; border: 1px solid #e8e8e8; }
+  .step { font-size: 12px; color: #999; margin-bottom: 40px; letter-spacing: 3px; text-transform: uppercase; }
+  h2 { font-size: 24px; font-weight: 400; color: #111; margin-bottom: 48px; line-height: 1.5; }
+  .options { display: flex; flex-direction: column; gap: 0; }
+  .option { padding: 20px 0; border-bottom: 1px solid #f0f0f0; font-size: 16px; color: #333; cursor: pointer; display: flex; align-items: center; justify-content: space-between; transition: color 0.15s; }
+  .option:hover { color: #000; }
+  .option:last-child { border-bottom: none; }
+  .arrow { color: #ccc; font-size: 18px; }
+  .option:hover .arrow { color: #000; }
+  .progress-bar { height: 2px; background: #f0f0f0; margin-bottom: 48px; }
+  .progress-fill { height: 100%; width: 12.5%; background: #111; }
+  .label { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); background: #111; color: white; padding: 6px 20px; border-radius: 100px; font-size: 13px; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="label">Стиль 2 — Минималистичный / чистый</div>
+<div class="card">
+  <div class="progress-bar"><div class="progress-fill"></div></div>
+  <div class="step">1 / 8</div>
+  <h2>Открылись три срочные вакансии одновременно. Как расставишь приоритеты?</h2>
+  <div class="options">
+    <div class="option">
+      Смотрю на данные — какая влияет на бизнес больше
+      <span class="arrow">→</span>
+    </div>
+    <div class="option">
+      Запускаю автоматизацию — пусть AI отсеет кандидатов
+      <span class="arrow">→</span>
+    </div>
+    <div class="option">
+      Строю план закрытия всех трёх с учётом зависимостей
+      <span class="arrow">→</span>
+    </div>
+    <div class="option">
+      Смотрю кого из резерва можно вырастить
+      <span class="arrow">→</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

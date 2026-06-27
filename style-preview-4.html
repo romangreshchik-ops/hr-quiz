@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Стиль 4 — Тёплый</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; background: #f5f0e8; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 40px; }
+  .card { background: #fffdf7; border-radius: 24px; padding: 52px; max-width: 560px; width: 100%; box-shadow: 0 4px 32px rgba(139,100,60,0.1); }
+  .step { font-size: 12px; color: #b89b7a; margin-bottom: 8px; letter-spacing: 2px; text-transform: uppercase; font-family: -apple-system, sans-serif; }
+  .progress { display: flex; gap: 6px; margin-bottom: 32px; align-items: center; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: #e8dcc8; }
+  .dot.active { background: #c47a3a; }
+  .count { font-size: 12px; color: #b89b7a; margin-left: 8px; font-family: -apple-system, sans-serif; }
+  h2 { font-size: 24px; font-weight: 400; color: #3d2b1a; margin-bottom: 36px; line-height: 1.55; }
+  .options { display: flex; flex-direction: column; gap: 12px; }
+  .option { padding: 18px 22px; border: 1.5px solid #e8dcc8; border-radius: 14px; font-size: 15px; color: #5c3d22; cursor: pointer; transition: all 0.2s; background: white; font-family: -apple-system, sans-serif; line-height: 1.4; }
+  .option:hover { border-color: #c47a3a; background: #fdf6ec; }
+  .label { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); background: #c47a3a; color: white; padding: 6px 20px; border-radius: 100px; font-size: 13px; font-weight: 700; font-family: -apple-system, sans-serif; }
+</style>
+</head>
+<body>
+<div class="label">Стиль 4 — Тёплый / уютный</div>
+<div class="card">
+  <div class="step">Принятие решений</div>
+  <div class="progress">
+    <div class="dot active"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <span class="count">1 из 8</span>
+  </div>
+  <h2>Открылись три срочные вакансии одновременно. Как расставишь приоритеты?</h2>
+  <div class="options">
+    <div class="option">Смотрю на данные — какая влияет на бизнес больше всего</div>
+    <div class="option">Запускаю автоматизацию — пусть AI отсеет кандидатов пока я думаю</div>
+    <div class="option">Строю план закрытия всех трёх с учётом зависимостей</div>
+    <div class="option">Смотрю кого из внутреннего кадрового резерва можно вырастить</div>
+  </div>
+</div>
+</body>
+</html>
